@@ -1,0 +1,186 @@
+/* Reset e estilos globais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family:
+        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+        Arial, sans-serif;
+    background-color: #f9fafb;
+}
+
+/* Container principal */
+.app-container {
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Estilos para inputs e selects */
+input[type="number"],
+select {
+    font-family: inherit;
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+input[type="number"]:focus,
+select:focus {
+    outline: none;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Estilos para botões */
+button {
+    font-family: inherit;
+    transition:
+        transform 0.1s,
+        box-shadow 0.2s,
+        opacity 0.2s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* SVG e elementos interativos */
+svg {
+    user-select: none;
+}
+
+svg rect {
+    transition: opacity 0.2s;
+}
+
+svg rect:hover {
+    opacity: 0.9;
+}
+
+/* Pontos de furação */
+svg circle[fill="#dc2626"] {
+    transition: r 0.2s;
+}
+
+svg circle[fill="#dc2626"]:hover {
+    r: 4;
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Animação de fade in para modal */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Animação de slide up para modal content */
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Aplicar animações */
+div[style*="position: fixed"][style*="rgba(0, 0, 0, 0.6)"] {
+    animation: fadeIn 0.2s ease-out;
+}
+
+div[style*="position: fixed"] > div[style*="background-color: white"] {
+    animation: slideUp 0.3s ease-out;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .app-container {
+        padding: 10px;
+    }
+
+    div[style*="max-width: 1400px"] {
+        padding: 10px !important;
+    }
+
+    button {
+        font-size: 12px !important;
+        padding: 8px 16px !important;
+    }
+
+    h1 {
+        font-size: 20px !important;
+    }
+}
+
+/* Print styles */
+@media print {
+    button,
+    select,
+    input,
+    a[href*="maintenance"] {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+}
+
+/* Utilitários */
+.no-select {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.grab {
+    cursor: grab;
+}
+
+.grabbing {
+    cursor: grabbing;
+}

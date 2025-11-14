@@ -1,0 +1,18 @@
+---
+import React from 'react';
+import BoardApp from '../components/BoardApp.jsx';
+import '../styles.css';
+---
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Montador de Quadro - Astro + React</title>
+  </head>
+  <body class="min-h-screen flex items-center justify-center bg-gray-900 text-white">
+    <div id="app" class="app-container max-w-4xl mx-auto p-6 bg-gray-800 rounded shadow-lg">
+      <BoardApp client:load />
+    </div>
+  </body>
+</html>

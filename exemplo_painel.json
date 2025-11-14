@@ -1,0 +1,246 @@
+{
+  "unit": "mm",
+  "description": "Todas as medidas estão em milímetros (mm) - Medidas reais para fabricação",
+  "board": {
+    "width_mm": 500,
+    "height_mm": 500,
+    "label": "50x50 cm"
+  },
+  "items": [
+    {
+      "id": 1705234567890,
+      "type": "canaleta",
+      "orientation": "horizontal",
+      "position_mm": {
+        "x": 20,
+        "y": 20,
+        "description": "Posição real em mm a partir do canto superior esquerdo do painel"
+      },
+      "dimensions_mm": {
+        "width": 460,
+        "height": 50,
+        "description": "Dimensões reais do componente em mm"
+      },
+      "drillingPoints_mm": [
+        {
+          "x": 40,
+          "y": 45,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 240,
+          "y": 45,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 440,
+          "y": 45,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 460,
+          "y": 45,
+          "description": "Coordenadas reais para furação em mm"
+        }
+      ]
+    },
+    {
+      "id": 1705234567891,
+      "type": "trilho",
+      "orientation": "horizontal",
+      "position_mm": {
+        "x": 50,
+        "y": 120,
+        "description": "Posição real em mm a partir do canto superior esquerdo do painel"
+      },
+      "dimensions_mm": {
+        "width": 400,
+        "height": 35,
+        "description": "Dimensões reais do componente em mm"
+      },
+      "drillingPoints_mm": [
+        {
+          "x": 70,
+          "y": 137.5,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 270,
+          "y": 137.5,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 430,
+          "y": 137.5,
+          "description": "Coordenadas reais para furação em mm"
+        }
+      ]
+    },
+    {
+      "id": 1705234567892,
+      "type": "trilho",
+      "orientation": "horizontal",
+      "position_mm": {
+        "x": 50,
+        "y": 220,
+        "description": "Posição real em mm a partir do canto superior esquerdo do painel"
+      },
+      "dimensions_mm": {
+        "width": 400,
+        "height": 35,
+        "description": "Dimensões reais do componente em mm"
+      },
+      "drillingPoints_mm": [
+        {
+          "x": 70,
+          "y": 237.5,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 270,
+          "y": 237.5,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 430,
+          "y": 237.5,
+          "description": "Coordenadas reais para furação em mm"
+        }
+      ]
+    },
+    {
+      "id": 1705234567893,
+      "type": "trilho",
+      "orientation": "horizontal",
+      "position_mm": {
+        "x": 50,
+        "y": 320,
+        "description": "Posição real em mm a partir do canto superior esquerdo do painel"
+      },
+      "dimensions_mm": {
+        "width": 400,
+        "height": 35,
+        "description": "Dimensões reais do componente em mm"
+      },
+      "drillingPoints_mm": [
+        {
+          "x": 70,
+          "y": 337.5,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 270,
+          "y": 337.5,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 430,
+          "y": 337.5,
+          "description": "Coordenadas reais para furação em mm"
+        }
+      ]
+    },
+    {
+      "id": 1705234567894,
+      "type": "canaleta",
+      "orientation": "vertical",
+      "position_mm": {
+        "x": 10,
+        "y": 90,
+        "description": "Posição real em mm a partir do canto superior esquerdo do painel"
+      },
+      "dimensions_mm": {
+        "width": 30,
+        "height": 320,
+        "description": "Dimensões reais do componente em mm"
+      },
+      "drillingPoints_mm": [
+        {
+          "x": 25,
+          "y": 110,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 25,
+          "y": 310,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 25,
+          "y": 390,
+          "description": "Coordenadas reais para furação em mm"
+        }
+      ]
+    },
+    {
+      "id": 1705234567895,
+      "type": "canaleta",
+      "orientation": "vertical",
+      "position_mm": {
+        "x": 460,
+        "y": 90,
+        "description": "Posição real em mm a partir do canto superior esquerdo do painel"
+      },
+      "dimensions_mm": {
+        "width": 30,
+        "height": 320,
+        "description": "Dimensões reais do componente em mm"
+      },
+      "drillingPoints_mm": [
+        {
+          "x": 475,
+          "y": 110,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 475,
+          "y": 310,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 475,
+          "y": 390,
+          "description": "Coordenadas reais para furação em mm"
+        }
+      ]
+    },
+    {
+      "id": 1705234567896,
+      "type": "canaleta",
+      "orientation": "horizontal",
+      "position_mm": {
+        "x": 20,
+        "y": 430,
+        "description": "Posição real em mm a partir do canto superior esquerdo do painel"
+      },
+      "dimensions_mm": {
+        "width": 460,
+        "height": 30,
+        "description": "Dimensões reais do componente em mm"
+      },
+      "drillingPoints_mm": [
+        {
+          "x": 40,
+          "y": 445,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 240,
+          "y": 445,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 440,
+          "y": 445,
+          "description": "Coordenadas reais para furação em mm"
+        },
+        {
+          "x": 460,
+          "y": 445,
+          "description": "Coordenadas reais para furação em mm"
+        }
+      ]
+    }
+  ],
+  "totalDrillingPoints": 25
+}
